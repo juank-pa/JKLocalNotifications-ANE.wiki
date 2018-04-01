@@ -1,5 +1,5 @@
 Wiki contents:
 
-Migration Guide
+[[Migration Guide|Migration-Guide]]
 
 

@@ -3,7 +3,7 @@ Versions not mentioned here do not have breaking or important changes and thus d
 # In develop
 
 # v1.2.0
-* Custom background actions are now fully supported on Android. But to enable support, the application XML must update the application class. Not doing it will simply make the app to behave as before. See [v1.1.0 notes](#v110)
+* Custom background actions are now fully supported on Android. But to enable support, the application XML must update the application class in the `manifestAdditions` section. Not doing it will simply make the app to behave as before. See [v1.1.0 notes](#v110)
   ```xml
   <application android:name="com.juankpro.ane.localnotif.Application">
   ```

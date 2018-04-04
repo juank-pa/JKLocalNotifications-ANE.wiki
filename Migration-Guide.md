@@ -1,6 +1,6 @@
 Versions not mentioned here do not have breaking or important changes and thus do not need any steps to migrate.
 
-# Unreleased
+# In develop
 
 # v1.2.0
 * Custom background actions are now fully supported on Android. But to enable support, the application XML must update the application class. Not doing it will simply make the app to behave as before. See [v1.1.0 notes](#v110)

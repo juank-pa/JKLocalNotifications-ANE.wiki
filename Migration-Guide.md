@@ -1,6 +1,9 @@
 Versions not mentioned here do not have breaking or important changes and thus do not need any steps to migrate.
 
 # In develop
+* [Upcoming]
+
+# v1.3.0
 * You need to add the following provider to the Android `manifestAdditions` `application` tag of your application XML file:
   ```xml
   <provider

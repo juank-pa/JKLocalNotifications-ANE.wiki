@@ -10,7 +10,10 @@ Versions not mentioned here do not have breaking or important changes and thus d
     android:exported="true"/>
   ```
   Replace `<package_name>` with your application package/namespace e.g. `com.company_name.app_name`.
-* Remove the `<service android:name="com.juankpro.ane.localnotif.util.PlayAudio"/>`tag from your application XML file `manifestAdditions` tag.
+* Remove the following tag from your application XML file `manifestAdditions` tag:
+  ```xml
+  <service android:name="com.juankpro.ane.localnotif.util.PlayAudio"/>
+  ```
 
 # v1.2.0
 * Custom background actions are now fully supported on Android. But to enable support, the application XML must update the application class in the `manifestAdditions` section. Not doing it will simply make the app to behave as before. See [v1.1.0 notes](#v110)

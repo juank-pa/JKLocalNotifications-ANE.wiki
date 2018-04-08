@@ -1,6 +1,16 @@
 Versions not mentioned here do not have breaking or important changes and thus do not need any steps to migrate.
 
 # In develop
+* You need to add the following provider to the Android `manifestAdditions` `application` tag of your application XML file:
+  ```xml
+  <provider
+    android:name="com.juankpro.ane.localnotif.NotificationSoundProvider"
+    android:authorities="<package_name>.notification_sound_provider"
+    android:enabled="true"
+    android:exported="true"/>
+  ```
+  Replace `<package_name>` with your application package/namespace e.g. `com.company_name.app_name`.
+* Remove the `<service android:name="com.juankpro.ane.localnotif.util.PlayAudio"/>`tag from your application XML file `manifestAdditions` tag.
 
 # v1.2.0
 * Custom background actions are now fully supported on Android. But to enable support, the application XML must update the application class in the `manifestAdditions` section. Not doing it will simply make the app to behave as before. See [v1.1.0 notes](#v110)

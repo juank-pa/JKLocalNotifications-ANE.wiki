@@ -4,7 +4,7 @@ Versions not mentioned here do not have breaking or important changes and thus d
 * [Upcoming]
 
 # v1.3.0
-* You need to add the following provider to the Android `manifestAdditions` `application` tag of your application XML file:
+* To add support for the new sound management scheme you need to add the following provider to the Android `manifestAdditions` `application` tag of your application XML file:
   ```xml
   <provider
     android:name="com.juankpro.ane.localnotif.NotificationSoundProvider"
